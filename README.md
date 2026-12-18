@@ -25,15 +25,16 @@ Badges:
 ---
 
 ## 📦 Featured Projects
-- Azure Pipelines + Hyper‑V
-  - https://github.com/norschel/AzurePipeline.HyperV
-  - Utilities and tasks to integrate Hyper‑V into Azure Pipelines scenarios.
-- GitHub Actions + Hyper‑V
-  - https://github.com/norschel/GitHubActions.HyperV
-  - Tools and actions for working with Hyper‑V in GitHub Actions workflows.
-- DevOps Tools collection
-  - https://github.com/theVOCE/devops-tools
-  - A curated set of handy DevOps scripts and utilities.
+- [AmazonMusicHistoryCleaner](https://github.com/norschel/AmazonMusicHistoryCleaner) — Clears Recently Played and Song History in the Amazon Music macOS app.
+- [flatex-Postbox-Downloader](https://github.com/norschel/flatex-Postbox-Downloader) — Downloads documents from the flatex.de postbox.
+- [DKB-Postbox-Downloader](https://github.com/norschel/DKB-Postbox-Downloader) — Downloads documents from the DKB postbox.
+- [SlidevPresenter](https://github.com/norschel/SlidevPresenter) — A Slidev presentation runtime with a PowerPoint-like experience.
+- [AzurePipeline.HyperV](https://github.com/norschel/AzurePipeline.HyperV) — Azure Pipelines tasks to manage Hyper-V virtual machines and snapshots.
+- [GitHubActions.HyperV](https://github.com/norschel/GitHubActions.HyperV) — A GitHub Action to manage Hyper-V virtual machines and snapshots.
+- [AzureDevOpsScripts](https://github.com/norschel/AzureDevOpsScripts) — Scripts to make Azure DevOps workflows easier.
+- [GetPocketExporter](https://github.com/norschel/GetPocketExporter) — Exports Pocket links and metadata for importing into linkding.
+- [WordToTFS](https://github.com/norschel/WordToTFS) — Syncs work items between Word and Azure DevOps.
+- [GitHubActions.VersionAssemblies](https://github.com/norschel/GitHubActions.VersionAssemblies) — Versions assemblies to match the build number.
 
 ---
 
