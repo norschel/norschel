@@ -31,7 +31,7 @@ Badges:
 - [SlidevPresenter](https://github.com/norschel/SlidevPresenter) — A Slidev presentation runtime with a PowerPoint-like experience.
 - [AzurePipeline.HyperV](https://github.com/norschel/AzurePipeline.HyperV) — Azure Pipelines tasks to manage Hyper-V virtual machines and snapshots.
 - [GitHubActions.HyperV](https://github.com/norschel/GitHubActions.HyperV) — A GitHub Action to manage Hyper-V virtual machines and snapshots.
-- [AzureDevOpsScripts](https://github.com/norschel/AzureDevOpsScripts) — Scripts to make Azure DevOps workflows easier.
+- [AzureDevOpsScripts](https://github.com/norschel/AzureDevOpsScripts) — Scripts to make Azure DevOps workflows easier (e.g. migrations, copy work item fields, exporting datastore data/extension data, etc.).
 
 ---
 
