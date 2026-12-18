@@ -32,9 +32,6 @@ Badges:
 - [AzurePipeline.HyperV](https://github.com/norschel/AzurePipeline.HyperV) — Azure Pipelines tasks to manage Hyper-V virtual machines and snapshots.
 - [GitHubActions.HyperV](https://github.com/norschel/GitHubActions.HyperV) — A GitHub Action to manage Hyper-V virtual machines and snapshots.
 - [AzureDevOpsScripts](https://github.com/norschel/AzureDevOpsScripts) — Scripts to make Azure DevOps workflows easier.
-- [GetPocketExporter](https://github.com/norschel/GetPocketExporter) — Exports Pocket links and metadata for importing into linkding.
-- [WordToTFS](https://github.com/norschel/WordToTFS) — Syncs work items between Word and Azure DevOps.
-- [GitHubActions.VersionAssemblies](https://github.com/norschel/GitHubActions.VersionAssemblies) — Versions assemblies to match the build number.
 
 ---
 
